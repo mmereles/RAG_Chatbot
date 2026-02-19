@@ -1,0 +1,15 @@
+langchain
+langchain-chroma
+langchain-community
+langchain-openai
+chromadb
+streamlit
+python-dotenv
+pypdf
+openai
+pandas
+pydantic
+requests
+numpy
+gradio
+sentence-transformers
